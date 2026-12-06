@@ -47,12 +47,12 @@ Total: **12,839** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 0 | 0 | 0 | 0 | 0 | 15 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 0 | 0 | 0 | 0 | 0 | 15 |
 
 ## Release assets
 
@@ -63,6 +63,14 @@ Total: **12,839** lines of code across **54** files in the top 5 languages.
 | [nkt-x86_64-linux-musl.tar.gz](https://github.com/fjebaker/nkt/releases/download/alpha-v0.2.9/nkt-x86_64-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 | [nkt-x86_64-macos-none.tar.gz](https://github.com/fjebaker/nkt/releases/download/alpha-v0.2.9/nkt-x86_64-macos-none.tar.gz) | 614.3 KiB | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/nkt). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.3.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for nkt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nkt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +80,4 @@ Install metadata for nkt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:17Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:27Z._
